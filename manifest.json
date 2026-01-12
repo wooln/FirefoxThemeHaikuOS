@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "version": "1.0",
+  "name": "Haiku OS theme",
+  "theme": {
+    "images": {
+      "additional_backgrounds": ["images/0.png"]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": ["center top"],
+      "additional_backgrounds_tiling": ["repeat-x"]
+    },
+    "colors": {
+      "toolbar": "rgb(216, 216, 216)",
+      "toolbar_text": "rgb(61, 61, 61)",
+      "frame": "rgb(252, 204, 4)",
+      "frame_inactive": "rgb(160, 160, 160)",
+      "tab_background_text": "rgb(53, 53, 53)",
+      "toolbar_field": "rgb(255, 255, 255)",
+      "toolbar_field_text": "rgb(53, 53, 53)",
+      "tab_line": "rgb(50, 102, 152)",
+      "popup": "rgb(216, 216, 216)",
+      "popup_text": "rgb(53, 53, 53)",
+      "tab_loading": "rgb(50, 102, 152)"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "haikuostheme@wooln"
+    }
+  }
+}
